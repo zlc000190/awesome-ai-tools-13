@@ -46,6 +46,7 @@
 - **[Stable Diffusion](https://stability.ai)** - 开源图像生成模型，可本地部署 ⭐⭐⭐⭐
 - **[Adobe Firefly](https://firefly.adobe.com)** - Adobe的AI图像生成工具，商用友好 ⭐⭐⭐⭐
 - **[文心一格](https://yige.baidu.com)** - 百度的AI绘画平台，支持中文提示词 ⭐⭐⭐
+- **[Seedream AI Studio](https://seedream4.video/)** - 字节跳动多模型AI图像生成平台（Seedream 5.0/4.5/4.0），AI图像竞技场排名第一，支持最多10张参考图，免费版可用 ⭐⭐⭐⭐⭐
 
 ### 图像编辑
 - **[Photoshop AI](https://www.adobe.com/products/photoshop.html)** - Adobe Photoshop内置的AI功能 ⭐⭐⭐⭐⭐
